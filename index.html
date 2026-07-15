@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chef's Table - Cooking Courses</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans bg-orange-50">
+
+  <!-- 1. NAVBAR -->
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-orange-600">👩‍🍳 Chef's Table</h1>
+      <ul class="hidden md:flex gap-6 font-medium">
+        <li><a href="#courses" class="hover:text-orange-600">Courses</a></li>
+        <li><a href="#about" class="hover:text-orange-600">About Chef</a></li>
+        <li><a href="#testimonials" class="hover:text-orange-600">Reviews</a></li>
+        <li><a href="#contact" class="hover:text-orange-600">Contact</a></li>
+      </ul>
+      <a href="#courses" class="bg-orange-600 text-white px-5 py-2 rounded-lg hover:bg-orange-700">Enroll Now</a>
+    </div>
+  </nav>
+
+  <!-- 2. HERO SECTION -->
+  <section class="bg-[url('https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=1600')] bg-cover bg-center h-screen bg-fixed p-40">
+    <div class="absolute inset-0 bg-black bg-opacity-60"></div>
+    <div class="relative max-w-7xl mx-auto px-4 h-full flex flex-col justify-center text-white">
+      <h2 class="text-5xl font-bold mb-4">Learn Cooking Like a Pro</h2>
+      <p class="text-xl mb-6">Online & Offline Cooking Courses for Beginners to Experts</p>
+      <div class="flex gap-4">
+        <a href="#courses" class="bg-orange-600 px-6 py-3 rounded-lg font-bold hover:bg-orange-700">View Courses</a>
+        <a href="#contact" class="bg-white text-orange-600 px-6 py-3 rounded-lg font-bold">Free Demo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. FEATURES -->
+  <section class="py-12 bg-white">
+    <div class="max-w-7xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+      <div><div class="text-4xl mb-2">📹</div><h4 class="font-semibold">Live + Recorded Classes</h4></div>
+      <div><div class="text-4xl mb-2">📜</div><h4 class="font-semibold">Certificate Included</h4></div>
+      <div><div class="text-4xl mb-2">👨‍🍳</div><h4 class="font-semibold">Expert Chefs</h4></div>
+      <div><div class="text-4xl mb-2">💬</div><h4 class="font-semibold">WhatsApp Support</h4></div>
+    </div>
+  </section>
+
+  <!-- 4. COURSES SECTION -->
+  <section id="courses" class="py-16">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-2">Our Popular Courses</h2>
+      <p class="text-center text-gray-600 mb-10">Choose your cooking journey</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <!-- Course 1 -->
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition">
+          <img src="https://imgs.search.brave.com/XgHsLucvXTBxbQQQTPC7pkkHJ0p8WNLPrklimGTMPhM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNTMv/NTYxLzQ0OS9zbWFs/bC9wbGF0dGVyLW9m/LWFzc29ydGVkLXN3/ZWV0LWV1cm9wZWFu/LXBhc3RyaWVzLWlu/Y2x1ZGluZy1kYW5p/c2gtcGFzdHJpZXMt/YW5kLXN0cnVkZWxz/LW1lYWxncmFwaHkt/cGhvdG8uanBn"  alt="Baking">
+          <div class="p-6">
+            <span class="bg-orange-100 text-orange-600 text-sm px-3 py-1 rounded-full">Beginner</span>
+            <h3 class="font-bold text-xl mt-3">Baking & Pastry Course</h3>
+            <p class="text-gray-600 text-sm mt-2">Cakes, Cookies, Bread, Pastries - 30 Recipes</p>
+            <div class="flex justify-between items-center mt-4">
+              <p class="text-orange-600 font-bold text-2xl">₹4,999</p>
+              <p class="text-gray-500">4 Weeks</p>
+            </div>
+            <button class="w-full mt-4 bg-orange-600 text-white py-3 rounded-lg font-semibold hover:bg-orange-700">Enroll Now</button>
+          </div>
+        </div>
+
+        <!-- Course 2 -->
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition border-2 border-orange-600">
+          <div class="bg-orange-600 text-white text-center py-1 text-sm font-bold">MOST POPULAR</div>
+          <img src="https://imgs.search.brave.com/WrV99jZq5kSru1rqc3vtz1V8w5jkg3k0EOWa_Hdd4BQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNTQv/MzUyLzM3Ni9zbWFs/bC9hc3NvcnRtZW50/LW9mLWluZGlhbi1j/dWlzaW5lLWRpc2hl/cy1vbi1hLXBsYXRl/LWZyZWUtcGhvdG8u/anBn"  alt="Indian Cuisine">
+          <div class="p-6">
+            <span class="bg-orange-100 text-orange-600 text-sm px-3 py-1 rounded-full">All Levels</span>
+            <h3 class="font-bold text-xl mt-3">Master Indian Cuisine</h3>
+            <p class="text-gray-600 text-sm mt-2">North + South Indian, Biryani, Curry, Sweets - 50 Recipes</p>
+            <div class="flex justify-between items-center mt-4">
+              <p class="text-orange-600 font-bold text-2xl">₹7,999</p>
+              <p class="text-gray-500">6 Weeks</p>
+            </div>
+            <button class="w-full mt-4 bg-orange-600 text-white py-3 rounded-lg font-semibold hover:bg-orange-700">Enroll Now</button>
+          </div>
+        </div>
+
+        <!-- Course 3 -->
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition">
+          <img src="https://imgs.search.brave.com/vXuWB9PwEsCz1gEXqUnDM-AM4tMhfBj_N9Fr92E9xVU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTAw/NTc0MTIyNi9waG90/by9zcGluYWNoLXNh/bGFkLXdpdGgtc3Ry/YXdiZXJyaWVzLWdv/YXQtY2hlZXNlLWJh/bHNhbWljLWFuZC13/YWxudXRzLmpwZz9z/PTYxMng2MTImdz0w/Jms9MjAmYz12ZWYx/V3lzWHI1RlJRckM1/MkZhXzBGZnNkUDNz/a2NMUzZXZm1ST0ZR/RXFrPQ"  alt="Healthy Cooking">
+          <div class="p-6">
+            <span class="bg-green-100 text-green-600 text-sm px-3 py-1 rounded-full">Advanced</span>
+            <h3 class="font-bold text-xl mt-3">Healthy & Diet Cooking</h3>
+            <p class="text-gray-600 text-sm mt-2">Keto, Vegan, Weight Loss Meals - 40 Recipes</p>
+            <div class="flex justify-between items-center mt-4">
+              <p class="text-orange-600 font-bold text-2xl">₹5,999</p>
+              <p class="text-gray-500">5 Weeks</p>
+            </div>
+            <button class="w-full mt-4 bg-orange-600 text-white py-3 rounded-lg font-semibold hover:bg-orange-700">Enroll Now</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. ABOUT CHEF -->
+  <section id="about" class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+      <img src="https://img.freepik.com/premium-photo/beautiful-lady-chef-wearing-white-jacket-with-hat-restaurant-background_1036468-11743.jpg" class="rounded-xl shadow-lg" alt="Chef" height="400px" width="500px">
+      <div>
+        <h2 class="text-3xl font-bold mb-4">Meet Chef Priya Sharma</h2>
+        <p class="text-gray-600 mb-4">15+ years experience. Trained at IHM Mumbai. Featured on MasterChef India. I’ve taught 5000+ students to cook restaurant-style food at home.</p>
+        <ul class="space-y-2 text-gray-700">
+          <li>✅ Step by step video guidance</li>
+          <li>✅ Ingredient list provided before class</li>
+          <li>✅ Lifetime access to recordings</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. TESTIMONIALS -->
+  <section id="testimonials" class="py-16">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-10">What Students Say</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-xl shadow">
+          <p class="text-gray-600">"Best baking course ever! I started my home bakery after this."</p>
+          <p class="font-bold mt-3">- Anjali, Kochi</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow">
+          <p class="text-gray-600">"Chef explains so clearly. My biryani now tastes like a restaurant."</p>
+          <p class="font-bold mt-3">- Rahul, Alwaye</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow">
+          <p class="text-gray-600">"Got my certificate and a job at a cafe. Thank you Chef's Table!"</p>
+          <p class="font-bold mt-3">- Meera, Thrissur</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. CONTACT / ENROLL FORM -->
+  <section id="contact" class="py-16 bg-white">
+    <div class="max-w-3xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-6">Book Your Free Demo Class</h2>
+      <form class="bg-orange-50 p-8 rounded-xl shadow-lg grid gap-4">
+        <input type="text" placeholder="Your Name" class="border border-gray-300 p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-600">
+        <input type="tel" placeholder="WhatsApp Number" class="border border-gray-300 p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-600">
+        <select class="border border-gray-300 p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-600">
+          <option>Select Course Interest</option>
+          <option>Baking & Pastry</option>
+          <option>Indian Cuisine</option>
+          <option>Healthy Cooking</option>
+        </select>
+        <button class="bg-orange-600 text-white py-3 rounded-lg font-bold hover:bg-orange-700">Book Free Demo</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- 8. FOOTER -->
+  <footer class="bg-gray-900 text-white py-8">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <h3 class="text-xl font-bold text-orange-500 mb-2">Chef's Table</h3>
+      <p class="text-gray-400">Call: +91 98765 43210 | Email: info@chefstable.com</p>
+      <p class="text-gray-500 mt-4">© 2026 Chef's Table. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
